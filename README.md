@@ -116,5 +116,4 @@ Where I can:
 
 ## Contact
 
-📫 huangjohnny22@gmail.com  
-🔗 https://www.linkedin.com/in/johnny-huang-387910304/
+📫 huangjohnny22@gmail.com
